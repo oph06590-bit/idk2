@@ -1,4 +1,6 @@
-# LYRIC-RATE v3.0 · Professional API kit
+
+
+(I used ChatGPT to do this)
 
 A JavaScript/Node.js starter API for cautious song-content screening and tracking where official age-classification information should be verified.
 
